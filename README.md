@@ -73,7 +73,7 @@ docker cp ~/Downloads/GD2015C1.bak sql_utn:/var/opt/mssql/data/
 
 ## 🔌 Paso 4: Configurar VS Code
 
-Usaremos VS Code como nuestro cliente de base de datos.
+Usaremos VS Code como nuestro cliente de base de datos. El manual de la catedra recomienza la app Azure pero Microsoft le esta dejando de dar soporte y recomineda usar VS Code 
 
 1.  Instala la [extensión](https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql) **SQL Server (mssql)** de Microsoft.
 <img width="1582" height="1035" alt="9 Extension VScode" src="https://github.com/user-attachments/assets/52194ff3-ed65-4418-b80b-ac72db68d465" />
@@ -118,14 +118,18 @@ MOVE 'GESTION2009_Log' TO '/var/opt/mssql/data/GestionDatosUTN.ldf';
   + FROM DISK: Le dice a SQL Server que el backup está en la ruta interna que usamos en el Paso 3.
   + WITH MOVE: ¡Este es clave! Como el backup fue creado en una PC ajena (posiblemente Windows con otras rutas), le estamos diciendo: "No busques las carpetas originales, mové los datos (.mdf) y los registros (.ldf) a estas nuevas carpetas dentro de mi Docker".
 
-3. Para ejecutarlo le podes dar a "play" o seleccionas todo el texto y apretas ⌘+⇧+E
+3. Para ejecutarlo le podes dar a "play" ▶︎ o seleccionas todo el texto y apretas ⌘+⇧+E
 Se va a abrir una especie de terminal llamada Query Results con muchas lineas, eso es bueno!
 4. En este momento ya deberías poder ver las tablas, para eso parate con el mouse sobre la carpeta "Databases" y presioná el boton de refresh ↻
 <img width="1582" height="1035" alt="14 Refresh" src="https://github.com/user-attachments/assets/98899aff-0d6f-426b-b9f7-29dde553ab18" />
 
-### ✅ ¡Listo\!
+### ✅ ¡Listo\! Ahora andá a localhost > Databases > GestionDatosUTN > Tables
+Ahí estan tus tablas.
 <img width="1582" height="1035" alt="15 Ver tablas" src="https://github.com/user-attachments/assets/ff789833-e7ed-47eb-8962-6463dd1987d4" />
 
 Ya puedes empezar a realizar tus consultas de SQL desde la comodidad de tu Mac.
 
-**¿Te gustaría que te ayude a redactar un pequeño script de prueba para verificar que las tablas se crearon correctamente?**
+Ahora recordá que cada vez que quieras utilizar esta base de datos tenes que primero abrir la app de docker, en el menú de la izquierda abrir "Containers" y darle a play. Una vez listo desde VS code en el icono de la extension SQL presionas "localhost" y se deberia conecar sin problema
+
+<img width="1382" height="832" alt="Captura de pantalla 2026-03-26 a la(s) 10 07 13 a  m" src="https://github.com/user-attachments/assets/a97423ca-1715-4d0d-919d-46841b53f2b7" />
+
