@@ -54,7 +54,7 @@ mcr.microsoft.com/azure-sql-edge
 
 A diferencia de Windows, aquí debemos "inyectar" el archivo de respaldo dentro del servidor virtual.
 
-1.  Descarga el archvio `.bak` proporcionado por la catedra 
+1.  Descarga el [archvio](https://github.com/lpangaro/Instalar-SQL-y-Restaurar-BD/blob/main/GD2015C1.bak) `.bak` proporcionado por la catedra 
 2.  En la Terminal, ejecuta:
 
 <!-- end list -->
